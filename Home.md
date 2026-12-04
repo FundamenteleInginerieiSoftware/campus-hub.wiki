@@ -2,7 +2,7 @@
 
 > **Auto-synced from [`PROGRESS.md`](https://github.com/FundamenteleInginerieiSoftware/campus-hub/blob/main/PROGRESS.md) on `main`.** Edit `PROGRESS.md` via pull request to update this page.
 
-> **Snapshot as of 26 Nov 2026 (Week 8, `main` `c4b7151`).** Maintained manually alongside weekly status refreshes. What is still left to do: [`docs/whats-left.md`](https://github.com/FundamenteleInginerieiSoftware/campus-hub/blob/main/docs/whats-left.md). Back to setup & quick start: [`README.md`](https://github.com/FundamenteleInginerieiSoftware/campus-hub/blob/main/README.md).
+> **Snapshot as of 4 Dec 2026 (Week 9, `main` `8994b40c`); the per-member PR logs below are from 26 Nov.** Maintained manually alongside weekly status refreshes. What is still left to do: [`docs/whats-left.md`](https://github.com/FundamenteleInginerieiSoftware/campus-hub/blob/main/docs/whats-left.md). Back to setup & quick start: [`README.md`](https://github.com/FundamenteleInginerieiSoftware/campus-hub/blob/main/README.md).
 
 | Milestone | Date / Target | Status |
 |---|---|---|
